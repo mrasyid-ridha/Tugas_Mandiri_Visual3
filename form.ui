@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMaster_Data">
+    <property name="title">
+     <string>Master Data</string>
+    </property>
+    <addaction name="actionKaryawan"/>
+    <addaction name="actionJabatan"/>
+    <addaction name="actionMitra"/>
+   </widget>
+   <widget class="QMenu" name="menuTransaksi">
+    <property name="title">
+     <string>Transaksi</string>
+    </property>
+    <addaction name="actionInput_Perhitungan_Gaji"/>
+   </widget>
+   <widget class="QMenu" name="menuKeluar">
+    <property name="title">
+     <string>Keluar</string>
+    </property>
+    <addaction name="actionExit"/>
+   </widget>
+   <addaction name="menuMaster_Data"/>
+   <addaction name="menuTransaksi"/>
+   <addaction name="menuKeluar"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionKaryawan">
+   <property name="text">
+    <string>Data Karyawan</string>
+   </property>
+  </action>
+  <action name="actionJabatan">
+   <property name="text">
+    <string>Data Jabatan</string>
+   </property>
+  </action>
+  <action name="actionMitra">
+   <property name="text">
+    <string>Data Mitra</string>
+   </property>
+  </action>
+  <action name="actionInput_Perhitungan_Gaji">
+   <property name="text">
+    <string>Input Perhitungan Gaji</string>
+   </property>
+  </action>
+  <action name="actionExit">
+   <property name="text">
+    <string>Exit</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
